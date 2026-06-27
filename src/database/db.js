@@ -12,7 +12,7 @@ const db = new sqlite3.Database(dbPath, (err) => {
   }
 });
 
-// Inicializa a tabela
+// Inicializa a tabela.
 db.serialize(() => {
   db.run(`
     CREATE TABLE IF NOT EXISTS products (
